@@ -1,2 +1,2 @@
 # Hello-World
-this is my first repository
+Hi, I'm Yasha and I am learning GitHub today!"
